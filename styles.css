@@ -149,3 +149,9 @@ th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
                              right 24px top 190px;
     }
 }
+
+.album-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
