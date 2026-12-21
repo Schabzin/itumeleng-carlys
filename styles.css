@@ -107,6 +107,7 @@ th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
+    object-position: top;
     border-radius: var(--radius);
 }
 
@@ -121,3 +122,30 @@ th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
 }
 
 .site-footer a { color: var(--navy); }
+
+#album {
+    display: block;
+    columns: 2;
+    column-gap: 12px;
+}
+
+#album img {
+    display: block;
+    width: 100%;
+    aspect-ratio: auto;
+    margin-bottom: 12px;
+    break-inside: avoid;
+}
+
+@media (min-width: 640px) {
+    #album { columns: 3; }
+}
+
+@media (min-width: 900px) {
+    body {
+        background-image: url("prints.svg"), url("prints.svg");
+        background-repeat: repeat-y, repeat-y;
+        background-position: left 24px top 40px,
+                             right 24px top 190px;
+    }
+}

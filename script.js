@@ -6,7 +6,7 @@ const FEES = [
 
 const PHOTOS = [
     { file: "photos/1.jpg", alt: "Our teachers together under the colourful umbrella" },
-    { file: "photos/2.jpg", alt: "The Itumeleng Carlys teaching team in uniform" },
+    { file: "photos/2.jpg", alt: "The Itumeleng Carlys teaching team in uniform", focus: "center" },
     { file: "photos/3.jpg", alt: "Children on an outing in front of a painted mural" },
     { file: "photos/4.jpg", alt: "Grade R graduation on stage" },
     { file: "photos/5.jpg", alt: "Red day at the playground" },
@@ -52,6 +52,7 @@ function buildGallery() {
         img.src = photo.file;
         img.alt = photo.alt;
         img.loading = "lazy";
+        if (photo.focus) img.style.objectPosition = photo.focus;
         grid.appendChild(img);
     }
 }
